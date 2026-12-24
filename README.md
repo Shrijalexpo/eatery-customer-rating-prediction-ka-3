@@ -22,8 +22,6 @@ A multiclass machine learning project that predicts customer ratings (1–5) for
 
 [Watch the project walkthrough](https://youtu.be/I2xKhUa5ry4)
 
-> Replace the placeholder above with your recorded project demonstration video link.
-
 ## Problem Statement
 
 The objective is to predict the rating given by a customer to an eatery based on the review text and available eatery information.
